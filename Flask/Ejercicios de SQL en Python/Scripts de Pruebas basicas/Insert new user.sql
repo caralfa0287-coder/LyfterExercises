@@ -1,0 +1,2 @@
+INSERT INTO lyfter_car_rental.users (name, email, username, password, birth_date, account_status)
+VALUES ('Carlos Rodriguez', 'carlos.rodriguez@example.com', 'carlosr98', 'DemoPassword123!', '1998-05-15', 'Active');

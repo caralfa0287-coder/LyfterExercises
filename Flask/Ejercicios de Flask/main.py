@@ -68,7 +68,11 @@ def create_task():
             "error": "The identifier is required"
         }), 400
 
-    
+    if type(identifier) is not int:
+        return jsonify({
+            "error": "The identifier must be an integer"
+        }), 400
+
     if any(t["identifier"] == identifier for t in tasks):
         return jsonify({
             "error": "A task with that identifier already exists"
